@@ -1,5 +1,9 @@
 # Assignment 03 - AI Content Detector
 
+**Name:** Zion Harris
+**GitHub Username:** soymlk94
+
+
 This assignment looks at using different machine learning and deep learning methods to perform AI content detection. The assignment is most relevant to our classes on explainability but also touches on topics in AI ethics, security, and some of sensor-related topics we have discussed in class (understanding how cameras process and effect images in practical settings).
 
 ## Python environment
